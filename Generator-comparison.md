@@ -1,11 +1,18 @@
-# Differences in generators
+# Comparison of some differences in generators
 
-Symbols:
+**Symbols:**
 
 - ✅ = correct
 - ☑️ = correct but opinionated
 - ⛔ = needs improvements
 - ❌ = invalid
+
+**Table of contents:**
+
+- [The "case" of the interface property name](#the-case-of-the-interface-property-name)
+- [Dictionary with array items](#dictionary-with-array-items)
+- [Array of dictionaries with array items](#array-of-dictionaries-with-array-items)
+
 
 ## The "case" of the interface property name
 
