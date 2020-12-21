@@ -14,6 +14,8 @@
 - [Array of dictionaries with array items](#array-of-dictionaries-with-array-items)
 
 
+---
+
 ## The "case" of the interface property name
 
 _Definition:_
@@ -47,6 +49,8 @@ export interface Pet {
   petType: string;
 }
 ```
+
+---
 
 ## Dictionary with array items
 
@@ -121,3 +125,5 @@ export interface InterfaceWithArrayOfDictionariesOfArrayOfRights {
   foo?: Array<any>;
 }
 ```
+
+---
