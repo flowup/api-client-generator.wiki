@@ -89,6 +89,8 @@ export interface InterfaceWithDictionaryOfArraysOfNumbers {
 }
 ```
 
+---
+
 ## Array of dictionaries with array items
 
 _Definition:_
